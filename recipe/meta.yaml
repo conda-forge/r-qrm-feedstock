@@ -3,7 +3,7 @@
 
 package:
   name: r-qrm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 327ff1acb478c0a47554c930ffd5c44ab9150e1617aea00b99f8b450c8956415
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
